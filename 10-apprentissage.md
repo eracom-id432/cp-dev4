@@ -28,7 +28,7 @@ Apprentissage du CMS WordPress à travers une série d'exercices, sur quatre le�
 - Modèles de page WordPress
 - Modification du modèle de la page d'accueil
 
-### Leçon du 7 septembre : Bricks
+### Leçon du 31 août : Bricks
 
 - Installation du thème Bricks
 - Fonctionnement de l'éditeur
@@ -38,7 +38,7 @@ Apprentissage du CMS WordPress à travers une série d'exercices, sur quatre le�
 - Les styles du site (Typographie)
 - Construction de la page d'accueil avec Bricks (Query)
 
-### Leçon du 28 septembre : ACF
+### Leçon du 14 septembre : ACF
 
 - Configurer un type de contenu "Portfolio"
 - Configurer les champs
@@ -53,7 +53,7 @@ Apprentissage du CMS WordPress à travers une série d'exercices, sur quatre le�
 - documentation en capture d'écran vidéo du travail réalisé. 
 - export ZIP du site web. 
 
-**Date du rendu:** Lundi 5 octobre 2026 au début du cours.
+**Date du rendu:** Lundi 21 septembre 2026 au début du cours.
 
 #### Critères: 
 
