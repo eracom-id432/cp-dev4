@@ -35,8 +35,12 @@ Apprentissage du CMS WordPress à travers une série d'exercices, sur quatre le�
 - Principe des styles CSS
 - Les en-têtes et pieds de page
 - Menu de navigation
+
+### Leçon du 7 septembre : Bricks (suite)
+
 - Les styles du site (Typographie)
 - Construction de la page d'accueil avec Bricks (Query)
+
 
 ### Leçon du 14 septembre : ACF
 
