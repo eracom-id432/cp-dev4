@@ -49,7 +49,7 @@ Apprentissage du CMS WordPress à travers une série d'exercices, sur quatre le�
 - Renseigner trois travaux de portfolio
 - Les templates de Bricks
 - Création du template "Portfolio"
-- Création du template Archive
+- Création du template "Homepage"
 
 ### Evaluation finale
 
