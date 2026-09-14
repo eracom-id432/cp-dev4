@@ -57,7 +57,7 @@ Apprentissage du CMS WordPress à travers une série d'exercices, sur quatre le�
 - documentation en capture d'écran vidéo du travail réalisé. 
 - export ZIP du site web. 
 
-**Date du rendu:** Lundi 21 septembre 2026 au début du cours.
+**Date du rendu:** Lundi 21 septembre 2026.
 
 #### Critères: 
 
