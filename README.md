@@ -11,9 +11,8 @@ Ces outils permettent de:
 Le CMS que nous utiliserons principalement est WordPress (augmenté de l'interface Bricks). Les raisons de ce choix:
 
 - WordPress est le CMS le plus largement utilisé dans le monde. Il y a de grandes chances que vous le rencontrerez dans votre vie professionnelle d'IMD.
-- WordPress est open-source et gratuit. Vous pouvez donc l'utiliser sans être forcé de payer une licence ou un abonnement.
+- WordPress est open-source et gratuit. Vous pouvez donc l'utiliser sans devoir payer une licence ou un abonnement.
 - WordPress est relativement facile à apprendre, tout en donnant une grande liberté visuelle dans la conception des sites.
-
 
 ## Planification du cours:
 
@@ -21,13 +20,13 @@ Le CMS que nous utiliserons principalement est WordPress (augmenté de l'interfa
 
 Apprentissage initial du CMS WordPress à travers une série d'exercices, sur quatre leçons.   
 **Rendu:** documentation en capture d'écran vidéo du travail réalisé.  
-**Date du rendu**: Lundi 5 octobre 2026 au début du cours.
+**Date du rendu**: Lundi 21 septembre 2026.
 
 ### Deuxième phase: application
 
 Un travail réel utilisant le CMS WordPress.
 
-Ce travail débutera le 5 octobre. 
+Ce travail débutera le 28 septembre. 
 
 ## Agenda
 
